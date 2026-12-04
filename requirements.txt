@@ -2,6 +2,7 @@
 # (models/best_model.pkl = XGBoost 3.1.0, encoders = scikit-learn 1.7.0);
 # the web layer (Streamlit) is a current release with its security fixes.
 streamlit==1.68.0
+altair==6.3.0
 pandas==2.3.3
 numpy==2.3.4
 scipy==1.16.3

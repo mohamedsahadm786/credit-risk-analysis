@@ -192,7 +192,12 @@ credit-risk-analysis/
 
 ## 🚀 Deployment (AWS)
 
-The Streamlit app runs in Docker on an AWS EC2 instance (Amazon Linux 2023, Elastic IP).
+The Streamlit app has three tabs: **Predict** (risk, probability and a SHAP chart of
+which details drove the decision), **Data insights** (the EDA charts from the notebook)
+and **Model performance** (metrics, confusion matrix, ROC curve, feature impact and
+the model comparison, scored live on the notebook's test set).
+
+It runs in Docker on an AWS EC2 instance (Amazon Linux 2023, Elastic IP).
 One CloudShell command creates the server, builds the image and starts the app;
 see [DEPLOY.md](DEPLOY.md).
 

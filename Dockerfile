@@ -18,6 +18,7 @@ RUN pip install -r requirements.lock.txt
 
 COPY app/ app/
 COPY models/ models/
+COPY data/ data/
 
 RUN useradd --create-home --uid 1000 appuser
 USER appuser
