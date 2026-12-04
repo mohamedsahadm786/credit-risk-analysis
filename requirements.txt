@@ -1,5 +1,12 @@
-streamlit
-pandas
-scikit-learn
-joblib
-numpy
+# The model stack is pinned to what the saved files were made with
+# (models/best_model.pkl = XGBoost 3.1.0, encoders = scikit-learn 1.7.0);
+# the web layer (Streamlit) is a current release with its security fixes.
+streamlit==1.68.0
+pandas==2.3.3
+numpy==2.3.4
+scipy==1.16.3
+scikit-learn==1.7.0
+joblib==1.5.2
+# xgboost-cpu is the same library without the ~300 MB GPU add-on (Linux only)
+xgboost-cpu==3.1.0; sys_platform == "linux"
+xgboost==3.1.0; sys_platform != "linux"

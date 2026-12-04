@@ -190,6 +190,14 @@ credit-risk-analysis/
 
 ---
 
+## 🚀 Deployment (AWS)
+
+The Streamlit app runs in Docker on an AWS EC2 instance (Amazon Linux 2023, Elastic IP).
+One CloudShell command creates the server, builds the image and starts the app;
+see [DEPLOY.md](DEPLOY.md).
+
+---
+
 ## 📈 Business Impact
 
 - Enables **faster and more consistent credit decisions**
